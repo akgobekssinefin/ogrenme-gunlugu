@@ -1,2 +1,8 @@
-# ogrenme-gunlugu
-BSM 101 - Bilgisayar Mühendisliğine Giriş Öğrenme Günlüğü
+# Öğrenme Günlüğüm
+
+Bu öğrenme günlüğünü, Bilgisayar Mühendisliğine Giriş dersinde öğrendiğim konuları daha iyi anlamak, öğrendiğim bilgileri örneklerle pekiştirmek ve daha sonra tekrar edebilmek amacıyla oluşturdum.
+
+## Notlar
+
+| Tarih | Konu | Not dosyası |
+|---|---|---|
