@@ -6,3 +6,4 @@ Bu öğrenme günlüğünü, Bilgisayar Mühendisliğine Giriş dersinde öğren
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | Python'da Listeler | [listeler/liste.md](listeler/liste.md) |
